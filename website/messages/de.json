@@ -6,7 +6,7 @@
   "nav": {
     "cta": "Kontakt aufnehmen",
     "skip": "Zum Inhalt springen",
-    "lang": "Auf Englisch wechseln",
+    "lang": "Sprache",
     "sections": "Abschnitte",
     "solution": "So funktioniert’s",
     "video": "Demo",
@@ -571,8 +571,6 @@
   "contact": {
     "title": "Kontakt",
     "sub": "Sie möchten tieout kennenlernen oder haben eine Frage? Schreiben Sie uns.",
-    "firstName": "Vorname",
-    "lastName": "Nachname",
     "email": "E-Mail",
     "phone": "Telefonnummer",
     "company": "Firma",
@@ -584,7 +582,9 @@
     "subject": "Kontaktanfrage über tieout.at",
     "delivery": "Wir öffnen einen E-Mail-Entwurf. Sie senden ihn in Ihrer E-Mail-App ab.",
     "ready": "Ihre Anfrage ist als E-Mail-Entwurf vorbereitet.",
-    "reopen": "Entwurf öffnen"
+    "reopen": "Entwurf öffnen",
+    "name": "Name",
+    "messageRequired": "Bitte geben Sie eine Nachricht ein."
   },
   "footer": {
     "claim": "Schlussrechnungen, die nichts liegen lassen.",

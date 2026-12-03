@@ -6,7 +6,7 @@
   "nav": {
     "cta": "Get in touch",
     "skip": "Skip to content",
-    "lang": "Switch to German",
+    "lang": "Language",
     "sections": "Sections",
     "solution": "How it works",
     "video": "Demo",
@@ -571,8 +571,6 @@
   "contact": {
     "title": "Contact",
     "sub": "Want to learn more about tieout or have a question? Get in touch.",
-    "firstName": "First name",
-    "lastName": "Last name",
     "email": "Email",
     "phone": "Phone number",
     "company": "Company",
@@ -584,7 +582,9 @@
     "subject": "Contact request via tieout.at",
     "delivery": "We open an email draft. Send it from your email app.",
     "ready": "Your request is ready as an email draft.",
-    "reopen": "Open draft"
+    "reopen": "Open draft",
+    "name": "Name",
+    "messageRequired": "Please enter a message."
   },
   "footer": {
     "claim": "Final invoices that leave nothing behind.",

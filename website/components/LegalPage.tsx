@@ -8,7 +8,7 @@ export function LegalPage({ locale, page }: { locale: Locale; page: "impressum" 
   const meta = page === "impressum" ? t.legal.impressum : t.legal.datenschutz;
   return (
     <>
-      <Header locale={locale} t={t.nav} />
+      <Header locale={locale} t={t.nav} page={page} />
       <main id="inhalt" className="legal">
         <div className="wrap" style={{ maxWidth: 900 }}>
           <p className="eyebrow">

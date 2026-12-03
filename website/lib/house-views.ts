@@ -10,6 +10,8 @@ import { finishHouse } from "./house-materials";
 export type HouseViews = { dispose(): void };
 
 const MODEL_PATH = "/models/house-10/";
+// Offset the top and bottom connectors so they never share a vertical track.
+const LABEL_PORTS = [.31, .31, .69, .69];
 const EXAMPLE_LOCATIONS = [
   new Vector3(-.25, .48, 1.94),
   new Vector3(1.38, 1.52, 1.94),
@@ -116,9 +118,10 @@ export async function createHouseViews(
       const x = canvas.left - bounds.left + (point.x + 1) * canvas.width / 2;
       const y = canvas.top - bounds.top + (1 - point.y) * canvas.height / 2;
       const label = card.getBoundingClientRect();
-      const startX = label.left - bounds.left + label.width / 2;
+      const startX = label.left - bounds.left + label.width * LABEL_PORTS[i];
       const startY = (i < 2 ? label.bottom : label.top) - bounds.top;
-      paths[i].setAttribute("d", `M${startX} ${startY} V${y} H${x}`);
+      const bendY = startY + (y - startY) * .68;
+      paths[i].setAttribute("d", `M${startX} ${startY} C${startX} ${bendY} ${startX} ${y} ${x} ${y}`);
       dots[i].setAttribute("cx", String(x));
       dots[i].setAttribute("cy", String(y));
     });

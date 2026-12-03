@@ -6,8 +6,7 @@ import { legalPath, type Locale, type Messages } from "@/lib/i18n";
 export function Contact({ t, locale, email }: { t: Messages["contact"]; locale: Locale; email: string }) {
   const [draft, setDraft] = useState("");
   const fields = [
-    { name: "firstName", label: t.firstName, autoComplete: "given-name", type: "text", maxLength: 100, required: true },
-    { name: "lastName", label: t.lastName, autoComplete: "family-name", type: "text", maxLength: 100, required: true },
+    { name: "name", label: t.name, autoComplete: "name", type: "text", maxLength: 160, required: true },
     { name: "email", label: t.email, autoComplete: "email", type: "email", maxLength: 254, required: true },
     { name: "phone", label: t.phone, autoComplete: "tel", type: "tel", maxLength: 60 },
     { name: "company", label: t.company, autoComplete: "organization", type: "text", maxLength: 150 },
@@ -19,7 +18,15 @@ export function Contact({ t, locale, email }: { t: Messages["contact"]; locale: 
     const value = (name: string) => String(data.get(name) ?? "").trim();
     const details = fields.flatMap(({ name, label }) => value(name) ? [`${label}: ${value(name)}`] : []);
     const message = value("message");
-    if (message) details.push("", t.message, message);
+    if (!message) {
+      const field = event.currentTarget.elements.namedItem("message");
+      if (field instanceof HTMLTextAreaElement) {
+        field.setCustomValidity(t.messageRequired);
+        field.reportValidity();
+      }
+      return;
+    }
+    details.push("", t.message, message);
     const url = `mailto:${email}?subject=${encodeURIComponent(t.subject)}&body=${encodeURIComponent(details.join("\r\n"))}`;
     setDraft(url);
     window.location.href = url;
@@ -40,8 +47,8 @@ export function Contact({ t, locale, email }: { t: Messages["contact"]; locale: 
                 </label>
               ))}
               <label className="contact-field contact-field--wide">
-                <span>{t.message} <small>{t.optional}</small></span>
-                <textarea name="message" rows={3} maxLength={1200} />
+                <span>{t.message} <span aria-hidden="true">*</span></span>
+                <textarea name="message" rows={3} maxLength={1200} required onInput={(event) => event.currentTarget.setCustomValidity("")} />
               </label>
             </div>
             <div className="contact-form__privacy">
