@@ -4,47 +4,30 @@
     "description": "tieout checks your final invoice against everything that happened on the project. Every line backed by evidence, no earned euro forgotten."
   },
   "nav": {
-    "cta": "Book a demo",
+    "cta": "Get in touch",
     "skip": "Skip to content",
-    "lang": "Language"
-  },
-  "measure": {
-    "aria": "Sections",
-    "labels": [
-      "Start",
-      "Problem",
-      "Solution",
-      "Video",
-      "Team",
-      "Demo"
-    ]
+    "lang": "Switch to German",
+    "sections": "Sections",
+    "solution": "How it works",
+    "video": "Demo",
+    "team": "Team",
+    "start": "Home",
+    "problem": "Problem",
+    "workflow": "Solution",
+    "twin": "Digital twin",
+    "demo": "Demo",
+    "contact": "Contact"
   },
   "hero": {
     "title1": "Final invoices",
     "title2": "that leave nothing behind",
-    "sub": "tieout checks your final invoice against everything that happened on the project. Every line backed by evidence, no earned euro forgotten.",
-    "cta": "Book a demo",
-    "secondary": "How it works",
-    "cards": {
-      "c1Tag": "Forgotten work found",
-      "c1Title": "Socket in room 5 moved",
-      "c1Text": "Requested on site by the client, never invoiced.",
-      "c1Value": "+ €780",
-      "c1Note": "added to the final invoice",
-      "c2Tag": "Change ordered by email",
-      "c2Title": "6 extra outlets on the 2nd floor",
-      "c2Value": "+ €2,736",
-      "c3Tag": "All evidence in one place",
-      "c3Title": "Plans, emails, photos, WhatsApp",
-      "c3Value": "1,248 records"
-    }
+    "sub": "tieout checks your final invoice against plans, emails and other project records.",
+    "cta": "Book a demo"
   },
   "solution": {
-    "problemEyebrow": "02 · Problem",
-    "title": "At the end of a project, money that was earned long ago is missing",
-    "problem": "Hourly work without a signature, extra quantities, changes agreed on site: what was arranged on the job often never makes it into the final invoice. The evidence is scattered across emails, plans, photos and people's heads. At the same time, clients increasingly check invoices with software and cut whatever lacks evidence.",
-    "solutionEyebrow": "03 · Solution",
-    "solution": "tieout connects all the data of your business into a digital twin and uses it to check every final invoice: what was built ends up on the invoice.",
+    "title": "Some of the work is missing from the final invoice",
+    "problem": "Extra quantities, hourly work and changes are often documented. When the evidence is scattered across emails, plans and photos, those items are easy to miss.",
+    "solution": "tieout brings project evidence together in a digital twin and checks it against the final invoice to show which work is still missing.",
     "flow": {
       "inputs": "Your data",
       "twin": "Digital twin",
@@ -388,73 +371,142 @@
       "level2Prefix": "Level 2 · Project",
       "outputProjectPrefix": "Project"
     },
-    "timeline": {
-      "timelineTitle": "Project Vienna 21",
-      "trackSite": "On site",
-      "trackInvoice": "Final invoice",
-      "without": "Today",
-      "with": "With tieout",
-      "missing": "missing",
-      "billed": "invoiced",
-      "found": "found",
-      "summaryWithout": "{n} of {total} changes not invoiced",
-      "summaryWith": "All {total} changes backed by evidence and invoiced",
-      "hint": "Switch and compare",
+    "invoiceGap": {
+      "project": "Example project: Wien 21",
+      "evidence": "Documented work",
+      "invoice": "Final invoice",
+      "summary": "{n} of {total} changes are missing from the invoice",
+      "missing": "Missing",
+      "billed": "Invoiced",
       "events": [
         {
-          "week": "Wk 12",
           "type": "WhatsApp",
-          "text": "Client: move socket in room 5",
+          "text": "Socket in room 5 moved",
           "amount": 780,
           "billed": false
         },
         {
-          "week": "Wk 15",
           "type": "Hours",
-          "text": "Cable tray extended, 18 hours, sheet signed",
+          "text": "Cable tray extended (18 hours)",
           "amount": 1170,
           "billed": true
         },
         {
-          "week": "Wk 19",
           "type": "Email",
-          "text": "Site management: 6 extra outlets on 2nd floor",
+          "text": "Six extra outlets on the second floor",
           "amount": 2736,
           "billed": false
         },
         {
-          "week": "Wk 23",
           "type": "Hours",
-          "text": "Plant room rebuilt, 6 hours, sheet unsigned",
+          "text": "Plant room rebuilt (6 hours)",
           "amount": 390,
           "billed": false
         },
         {
-          "week": "Wk 27",
           "type": "Plan",
-          "text": "Plan rev. D: cable route changed",
+          "text": "Cable route changed in revision D",
           "amount": 4120,
           "billed": true
         },
         {
-          "week": "Wk 31",
           "type": "Photo",
-          "text": "Extra lights installed in stairwell",
+          "text": "Extra lights installed in the stairwell",
           "amount": 1640,
           "billed": false
         }
       ]
     },
-    "zoomHint": "Tap to enlarge"
+    "zoomHint": "Tap to enlarge",
+    "solutionTitle": "One house. Its digital twin.",
+    "house": {
+      "site": "The house as built",
+      "siteNote": "Every change leaves a record in plans, emails, photos or timesheets.",
+      "twin": "The digital twin",
+      "missing": "Missing from the final invoice",
+      "unavailable": "The 3D model could not load in this browser."
+    },
+    "lostWork": {
+      "sources": "Project inbox",
+      "project": "Example project: Wien 21",
+      "incoming": "Incoming",
+      "waiting": "Waiting for updates…",
+      "tracked": "Tracked for the final invoice",
+      "removed": "Lost before invoicing",
+      "missed": "Amount you would miss",
+      "items": [
+        {
+          "source": "Email",
+          "text": "Six extra outlets",
+          "amount": 2736,
+          "channel": "email",
+          "drop": null
+        },
+        {
+          "source": "On site",
+          "text": "Socket in room 5 moved",
+          "amount": 780,
+          "channel": "site",
+          "drop": null
+        },
+        {
+          "source": "Drawing",
+          "text": "Cable route changed in revision D",
+          "amount": 4120,
+          "channel": "plan",
+          "drop": 0
+        },
+        {
+          "source": "Timesheet",
+          "text": "Plant room rebuild",
+          "amount": 390,
+          "channel": "hours",
+          "drop": null
+        },
+        {
+          "source": "Measurements",
+          "text": "Cable tray extended",
+          "amount": 1170,
+          "channel": "app",
+          "drop": 1
+        },
+        {
+          "source": "Agent",
+          "text": "Extra stairwell lighting",
+          "amount": 1640,
+          "channel": "chat",
+          "drop": null
+        },
+        {
+          "source": "Email",
+          "text": "Second data outlet",
+          "amount": 460,
+          "channel": "email",
+          "drop": 3
+        },
+        {
+          "source": "Timesheet",
+          "text": "Distribution board installation",
+          "amount": 840,
+          "channel": "hours",
+          "drop": null
+        },
+        {
+          "source": "Measurements",
+          "text": "Extra cable trunking",
+          "amount": 320,
+          "channel": "app",
+          "drop": 5
+        }
+      ]
+    }
   },
   "video": {
-    "eyebrow": "04 · Product video",
     "title": "tieout in under a minute",
     "label": "tieout launch film",
     "play": "Play video"
   },
   "team": {
-    "eyebrow": "05 · About us",
     "title": "Who builds tieout",
     "role": "Co-Founder",
     "linkedin": "LinkedIn",
@@ -517,162 +569,98 @@
     ]
   },
   "contact": {
-    "eyebrow": "06 · Demo",
-    "title": "Book a demo",
-    "sub": "We show you tieout on a sample project. Afterwards you decide whether it fits your business.",
-    "points": [
-      "30 minutes, online",
-      "Live on a sample project",
-      "No data needed from you"
-    ],
-    "mailLabel": "Or by email",
-    "mail": "kontakt@tieout.at",
-    "progress": "Step {n} of {total}",
-    "back": "Back",
-    "next": "Next",
-    "steps": {
-      "need": {
-        "label": "Goal",
-        "title": "What are you looking for?",
-        "options": [
-          "Complete final invoices",
-          "Fully documented daywork",
-          "Bring measurement and invoicing together",
-          "Just have a look first"
-        ]
-      },
-      "trade": {
-        "label": "Trade",
-        "title": "Which trade do you work in?",
-        "options": [
-          "Electrical",
-          "Heating, ventilation, plumbing",
-          "Construction",
-          "Another trade"
-        ]
-      },
-      "size": {
-        "label": "Business",
-        "title": "How large is your business?",
-        "options": [
-          "1 to 10 employees",
-          "11 to 50 employees",
-          "51 to 250 employees",
-          "More than 250 employees"
-        ]
-      },
-      "details": {
-        "label": "Contact",
-        "title": "Where may we write to you?"
-      }
-    },
-    "calendlyUrl": "https://calendly.com/northwoodjack181/tieout-meeting",
-    "loading": "Loading calendar …",
-    "book": {
-      "title": "Book a time directly",
-      "sub": "Choose a day and time. The confirmation arrives by email."
-    },
-    "ask": {
-      "title": "Or we get in touch with you"
-    },
+    "title": "Contact",
+    "sub": "Want to learn more about tieout or have a question? Get in touch.",
+    "firstName": "First name",
+    "lastName": "Last name",
     "email": "Email",
-    "submit": "Send",
-    "consent": "I agree that tieout may contact me about this request by email. I can withdraw my consent at any time. Details in the privacy policy.",
-    "errorEmail": "Please enter a valid email address.",
-    "errorConsent": "Without your consent we cannot reply.",
-    "success": "Request received",
-    "successNote": "Preview: this form does not send anything yet. [[PLACEHOLDER: form backend]]"
+    "phone": "Phone number",
+    "company": "Company",
+    "message": "Message",
+    "optional": "optional",
+    "consent": "I agree that tieout may contact me about this request by email or at the phone number I provided.",
+    "privacy": "Privacy policy",
+    "submit": "Prepare request",
+    "subject": "Contact request via tieout.at",
+    "delivery": "We open an email draft. Send it from your email app.",
+    "ready": "Your request is ready as an email draft.",
+    "reopen": "Open draft"
   },
   "footer": {
     "claim": "Final invoices that leave nothing behind.",
-    "legal": "[[PLACEHOLDER: legal form]] · [[PLACEHOLDER: address]]",
     "impressum": "Legal notice",
     "datenschutz": "Privacy",
     "linkedin": "LinkedIn",
-    "preview": "Preview",
-    "linkedinUrl": "https://www.linkedin.com/company/tieout-at/"
+    "linkedinUrl": "https://www.linkedin.com/company/tieout-at/",
+    "mail": "kontakt@tieout.at"
   },
   "legal": {
     "back": "Back to home",
     "impressum": {
       "title": "Legal notice",
-      "note": "Placeholder. Details will follow once the company is founded.",
       "rows": [
-        [
-          "Media owner and publisher",
-          "[[PLACEHOLDER: company name]]"
-        ],
-        [
-          "Legal form",
-          "[[PLACEHOLDER: legal form]]"
-        ],
-        [
-          "Registered office and address",
-          "[[PLACEHOLDER: address]]"
-        ],
-        [
-          "Company register number",
-          "[[PLACEHOLDER: FN]]"
-        ],
-        [
-          "Register court",
-          "[[PLACEHOLDER: court]]"
-        ],
-        [
-          "VAT ID",
-          "[[PLACEHOLDER: UID]]"
-        ],
-        [
-          "Business purpose",
-          "[[PLACEHOLDER: purpose]]"
-        ],
-        [
-          "Managing directors",
-          "[[PLACEHOLDER: names]]"
-        ],
         [
           "Contact",
           "kontakt@tieout.at"
-        ],
-        [
-          "Supervisory authority, chamber",
-          "[[PLACEHOLDER: authority, chamber]]"
-        ],
-        [
-          "Editorial line",
-          "[[PLACEHOLDER: editorial line]]"
         ]
       ]
     },
     "datenschutz": {
       "title": "Privacy policy",
-      "note": "Placeholder. The text will be drafted with our lawyer once hosting, form and analytics are decided.",
       "sections": [
         [
-          "Controller",
-          "[[PLACEHOLDER: controller under Art. 4(7) GDPR]]"
+          "Contact",
+          "kontakt@tieout.at"
         ],
         [
-          "Hosting",
-          "[[PLACEHOLDER: provider, location, DPA]]"
-        ],
-        [
-          "Demo request",
-          "[[PLACEHOLDER: purpose, legal basis, retention]]"
-        ],
-        [
-          "Analytics",
-          "[[PLACEHOLDER: cookieless, provider]]"
-        ],
-        [
-          "Cookies",
-          "This preview does not set any cookies."
-        ],
-        [
-          "Your rights",
-          "[[PLACEHOLDER: access, rectification, erasure, complaint to the data protection authority]]"
+          "Contact form",
+          "The form uses your details to prepare an email draft. The website does not transmit those details. When you send the draft, tieout receives your email so it can respond to your request."
         ]
       ]
     }
+  },
+  "workflow": {
+    "title": "From site photo to final invoice",
+    "capture": "1. Report it on WhatsApp",
+    "record": "2. Record it in tieout",
+    "bill": "3. Add it to the invoice",
+    "agent": "tieout Agent",
+    "sent": "Sent",
+    "item": "Socket in room 5 moved",
+    "project": "Project",
+    "projectName": "Wien 21",
+    "price": "Agreed price",
+    "evidence": "Evidence",
+    "photo": "Site photo",
+    "recorded": "Recorded",
+    "invoice": "Final invoice",
+    "additional": "Added to the invoice",
+    "composer": "Write a message",
+    "position": "Line item",
+    "chatProject": "Wien 21 site, room 5.",
+    "chatChange": "Moved the socket to the opposite wall.",
+    "chatPrice": "Agreed with the client: {price}.",
+    "existing": [
+      {
+        "text": "Cable tray extended",
+        "amount": 1170
+      },
+      {
+        "text": "Cable route changed in revision D",
+        "amount": 4120
+      },
+      {
+        "text": "Second data outlet",
+        "amount": 460
+      }
+    ]
+  },
+  "appPreview": {
+    "search": "Search",
+    "projects": "Projects",
+    "inbox": "Inbox",
+    "reports": "Agent",
+    "evidence": "Evidence",
+    "invoices": "Final invoices"
   }
 }

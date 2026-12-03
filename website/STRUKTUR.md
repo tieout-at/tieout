@@ -8,13 +8,14 @@ In a few seconds the page says what tieout does: **Schlussrechnungen, die nichts
 
 ## 2. Page
 
-One page per language, sections in this order (labels of the side navigation in brackets):
+One page per language, sections in this order:
 
 | # | Section | Content | Component |
 |---|---|---|---|
-| 01 | Hero (Start) | headline, subline, three photos, each with one benefit | `sections/Hero.tsx` |
-| 02 | Problem | the project timeline of Wien 21 with the switch „Heute \| Mit tieout“ | `problem/Timeline.tsx` |
-| 03 | Lösung | the flow: Ihre Daten → Digitaler Zwilling → Ergebnis, sample projects rotate | `flow/Flow.tsx`, `sections/Solution.tsx` |
+| | Hero | headline, short explanation and two actions | `sections/Hero.tsx` |
+| 02 | Problem | emails, on-site agreements and extra work drop out of the invoice in an animated example | `problem/InvoiceGap.tsx` |
+| | Workflow | three animated views show a WhatsApp report, its record in tieout and the invoice line | `sections/Workflow.tsx` |
+| 03 | Lösung | the supplied 3D house beside its digital twin, with unbilled work highlighted | `sections/HouseComparison.tsx` |
 | 04 | Produktvideo (Video) | the launch film, 16:9 on laptops, 4:5 on phones | `sections/Video.tsx` |
 | 05 | Über uns (Team) | five founders with role, one university and two stations as logos, LinkedIn; five columns, three below 960 px, two below 600 px | `sections/Team.tsx` |
 | 06 | Demo | two ways side by side: the booking in Calendly (loaded when the visitor comes near the section) and a short request (three questions answered by click, then the email address) | `sections/Contact.tsx` |
@@ -30,11 +31,11 @@ The three steps of section 03 (`messages/de.json`, key `solution`) are also the 
 |---|---|
 | Colours | paper `#F4F6F9`, ink `#0A1020`, ultramarine `#1D3BFF`; lines only: grid `#D5DCE6`, fine grid `#E8ECF2` |
 | Type | Inter Tight (headlines 600, text 400); IBM Plex Mono for numbers, dimensions and labels |
-| Background | architect's paper: grid 48 px, fine grid 12 px |
-| Leitmotif | dimension lines for numbers, transitions and the side navigation (measuring point in ultramarine) |
-| Buttons | primary ultramarine with white text, secondary outline in ink; corners square (0 to 2 px) |
+| Background | White, with a blueprint grid in the solution section, paper in problem and demo, and a dark film section |
+| Navigation | Sticky header with section links, language switch and demo button |
+| Buttons | primary ultramarine with white text, secondary outline in ink; slightly rounded corners |
 | Motion | calm: lines draw themselves, nothing bounces; `prefers-reduced-motion` turns animations off |
-| Phones | the laptop layout of timeline and flow is scaled down (`ui/Fit.tsx`); no horizontal scrolling at 390 px |
+| Phones | the laptop layout of the flow is scaled down (`ui/Fit.tsx`); no horizontal scrolling at 390 px |
 
 Logo and brand files: [`../brand/README.md`](../brand/README.md).
 

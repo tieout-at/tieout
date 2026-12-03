@@ -1,5 +1,4 @@
 import { homePath, legalPath, type Locale, type Messages } from "@/lib/i18n";
-import { Ph } from "@/components/ui/Ph";
 import { LogoMark } from "@/components/ui/Logo";
 
 export function Footer({ t, locale }: { t: Messages["footer"]; locale: Locale }) {
@@ -12,9 +11,6 @@ export function Footer({ t, locale }: { t: Messages["footer"]; locale: Locale })
             <span>tieout</span>
           </a>
           <small>{t.claim}</small>
-          <small>
-            <Ph text={t.legal} />
-          </small>
           <small>© 2026 tieout</small>
         </div>
         <nav className="footer__links" aria-label="Footer">
@@ -24,6 +20,9 @@ export function Footer({ t, locale }: { t: Messages["footer"]; locale: Locale })
             {t.linkedin} <span aria-hidden="true">↗</span>
           </a>
         </nav>
+      </div>
+      <div className="wrap footer__contact">
+        <a href={`mailto:${t.mail}`}>{t.mail}</a>
       </div>
     </footer>
   );

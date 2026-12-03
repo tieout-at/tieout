@@ -19,7 +19,6 @@ export function Team({ t }: { t: Messages["team"] }) {
   return (
     <section id="team" className="section">
       <div className="wrap">
-        <p className="eyebrow">{t.eyebrow}</p>
         <h2 className="h-section">{t.title}</h2>
         <div className="team">
           {t.members.map((m, i) => (

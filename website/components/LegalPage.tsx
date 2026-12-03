@@ -1,7 +1,6 @@
 import { getMessages, homePath, type Locale } from "@/lib/i18n";
 import { Header } from "@/components/nav/Header";
 import { Footer } from "@/components/Footer";
-import { Ph } from "@/components/ui/Ph";
 
 export function LegalPage({ locale, page }: { locale: Locale; page: "impressum" | "datenschutz" }) {
   const t = getMessages(locale);
@@ -16,15 +15,12 @@ export function LegalPage({ locale, page }: { locale: Locale; page: "impressum" 
             <a href={homePath(locale)} style={{ textDecoration: "none" }}>← {t.legal.back}</a>
           </p>
           <h1 className="h-section">{meta.title}</h1>
-          <p className="legal__note">{meta.note}</p>
           <table>
             <tbody>
               {rows.map(([k, v]) => (
                 <tr key={k}>
                   <td>{k}</td>
-                  <td>
-                    <Ph text={v} />
-                  </td>
+                  <td>{v}</td>
                 </tr>
               ))}
             </tbody>
@@ -32,7 +28,6 @@ export function LegalPage({ locale, page }: { locale: Locale; page: "impressum" 
         </div>
       </main>
       <Footer t={t.footer} locale={locale} />
-      <div className="preview-flag">{t.footer.preview}</div>
     </>
   );
 }

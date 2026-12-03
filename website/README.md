@@ -28,10 +28,10 @@ app/globals.css      design tokens (paper, ink, ultramarine), grid, all styles
 components/nav/      header with DE/EN switch, section navigation
 components/sections/ sections: hero, problem and solution, video, team, demo
 components/flow/     animated flow inputs → twin → final invoice (SVG, sample projects rotate every 5 s)
-components/problem/  project timeline with "today | with tieout" switch
+components/problem/  project example comparing documented work with the final invoice
 components/ui/       logo, dimension line, placeholder, reveal, Fit (laptop layout scaled down on phones)
 messages/            all copy: de.json, en.json
-public/hero/         hero photos (Unsplash, sources in QUELLEN.md)
+public/hero/         construction-site imagery (Unsplash, sources in QUELLEN.md)
 public/team/         team photos (LinkedIn, with the team's consent)
 public/logos/        logos of universities and employers, recoloured in ultramarine
 ```

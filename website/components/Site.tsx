@@ -1,8 +1,8 @@
 import { getMessages, type Locale } from "@/lib/i18n";
 import { Header } from "@/components/nav/Header";
-import { MeasureNav } from "@/components/nav/MeasureNav";
 import { Hero } from "@/components/sections/Hero";
-import { Solution } from "@/components/sections/Solution";
+import { Workflow } from "@/components/sections/Workflow";
+import { Problem, Solution } from "@/components/sections/Solution";
 import { Video } from "@/components/sections/Video";
 import { Team } from "@/components/sections/Team";
 import { Contact } from "@/components/sections/Contact";
@@ -13,16 +13,16 @@ export function Site({ locale }: { locale: Locale }) {
   return (
     <>
       <Header locale={locale} t={t.nav} />
-      <MeasureNav labels={t.measure.labels} aria={t.measure.aria} />
       <main id="inhalt">
         <Hero t={t.hero} />
+        <Problem t={t.solution} locale={locale} app={t.appPreview} />
+        <Workflow t={t.workflow} locale={locale} app={t.appPreview} />
         <Solution t={t.solution} locale={locale} />
         <Video t={t.video} />
         <Team t={t.team} />
-        <Contact t={t.contact} locale={locale} />
+        <Contact t={t.contact} locale={locale} email={t.footer.mail} />
       </main>
       <Footer t={t.footer} locale={locale} />
-      <div className="preview-flag">{t.footer.preview}</div>
     </>
   );
 }

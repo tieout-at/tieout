@@ -1,33 +1,31 @@
 import type { Locale, Messages } from "@/lib/i18n";
-import { Flow } from "@/components/flow/Flow";
-import { Timeline } from "@/components/problem/Timeline";
-import { Fit } from "@/components/ui/Fit";
+import { HouseComparison } from "@/components/sections/HouseComparison";
+import { InvoiceGap } from "@/components/problem/InvoiceGap";
 
-/** Problem als Projektverlauf, darunter die Lösung mit dem laufenden Ablauf. */
+export function Problem({ t, locale, app }: { t: Messages["solution"]; locale: Locale; app: Messages["appPreview"] }) {
+  return (
+    <section id="problem" className="section">
+      <div className="wrap">
+        <div className="problem__head">
+          <h2 className="h-section">{t.title}</h2>
+          <p className="ps__problem">{t.problem}</p>
+        </div>
+        <InvoiceGap copy={t.lostWork} locale={locale} app={app} />
+      </div>
+    </section>
+  );
+}
+
 export function Solution({ t, locale }: { t: Messages["solution"]; locale: Locale }) {
   return (
-    <>
-      <section id="problem" className="section">
-        <div className="wrap">
-          <p className="eyebrow">{t.problemEyebrow}</p>
-          <div className="problem__head">
-            <h2 className="h-section">{t.title}</h2>
-            <p className="ps__problem">{t.problem}</p>
-          </div>
-          <Fit width={820}>
-            <Timeline t={t.timeline} locale={locale} />
-          </Fit>
+    <section id="loesung" className="section">
+      <div className="wrap">
+        <div className="problem__head">
+          <h2 className="h-section">{t.solutionTitle}</h2>
+          <p className="ps__problem">{t.solution}</p>
         </div>
-      </section>
-      <section id="loesung" className="section">
-        <div className="wrap">
-          <p className="eyebrow">{t.solutionEyebrow}</p>
-          <p className="ps__solution">{t.solution}</p>
-          <Fit width={1100} zoom hint={t.zoomHint}>
-            <Flow t={t.flow} locale={locale} />
-          </Fit>
-        </div>
-      </section>
-    </>
+        <HouseComparison t={t.house} gap={t.invoiceGap} locale={locale} />
+      </div>
+    </section>
   );
 }

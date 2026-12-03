@@ -4,47 +4,30 @@
     "description": "tieout prüft Ihre Schlussrechnung gegen alles, was im Projekt passiert ist. Jede Position belegt, kein Euro vergessen."
   },
   "nav": {
-    "cta": "Demo buchen",
+    "cta": "Kontakt aufnehmen",
     "skip": "Zum Inhalt springen",
-    "lang": "Sprache"
-  },
-  "measure": {
-    "aria": "Abschnitte",
-    "labels": [
-      "Start",
-      "Problem",
-      "Lösung",
-      "Video",
-      "Team",
-      "Demo"
-    ]
+    "lang": "Auf Englisch wechseln",
+    "sections": "Abschnitte",
+    "solution": "So funktioniert’s",
+    "video": "Demo",
+    "team": "Team",
+    "start": "Start",
+    "problem": "Problem",
+    "workflow": "Lösung",
+    "twin": "Zwilling",
+    "demo": "Demo",
+    "contact": "Kontakt"
   },
   "hero": {
     "title1": "Schlussrechnungen,",
     "title2": "die nichts liegen lassen",
-    "sub": "tieout prüft Ihre Schlussrechnung gegen alles, was im Projekt passiert ist. Jede Position belegt, kein verdienter Euro vergessen.",
-    "cta": "Demo buchen",
-    "secondary": "So funktioniert es",
-    "cards": {
-      "c1Tag": "Vergessene Leistung gefunden",
-      "c1Title": "Steckdose in Raum 5 versetzt",
-      "c1Text": "Per Zuruf vom Bauherrn beauftragt, nie verrechnet.",
-      "c1Value": "+ 780 €",
-      "c1Note": "in die Schlussrechnung übernommen",
-      "c2Tag": "Änderung per Mail angeordnet",
-      "c2Title": "6 zusätzliche Auslässe im 2. OG",
-      "c2Value": "+ 2.736 €",
-      "c3Tag": "Alle Belege an einem Ort",
-      "c3Title": "Pläne, Mails, Fotos, WhatsApp",
-      "c3Value": "1.248 Belege"
-    }
+    "sub": "tieout gleicht Ihre Schlussrechnung mit Plänen, Mails und weiteren Projektbelegen ab.",
+    "cta": "Demo buchen"
   },
   "solution": {
-    "problemEyebrow": "02 · Problem",
-    "title": "Am Projektende fehlt Geld, das längst verdient ist",
-    "problem": "Stundenarbeit ohne Unterschrift, Mehrmengen, Änderungen per Zuruf: Was auf der Baustelle vereinbart wurde, landet oft nicht in der Schlussrechnung. Die Belege dafür liegen verstreut in Mails, Plänen, Fotos und Köpfen. Gleichzeitig prüfen Auftraggeber Rechnungen immer öfter mit Software und kürzen, was nicht belegt ist.",
-    "solutionEyebrow": "03 · Lösung",
-    "solution": "tieout verbindet alle Daten Ihres Betriebs zu einem digitalen Zwilling und prüft damit jede Schlussrechnung: Was gebaut wurde, kommt auch in die Rechnung.",
+    "title": "Ein Teil der Arbeit fehlt in der Schlussrechnung",
+    "problem": "Mehrmengen, Regiestunden und Änderungen sind oft dokumentiert. Wenn die Belege in Mails, Plänen und Fotos verstreut liegen, werden die zugehörigen Leistungen leicht übersehen.",
+    "solution": "tieout verbindet Projektbelege im digitalen Zwilling und gleicht sie mit der Schlussrechnung ab. So wird sichtbar, welche Leistungen noch fehlen.",
     "flow": {
       "inputs": "Ihre Daten",
       "twin": "Digitaler Zwilling",
@@ -388,56 +371,45 @@
       "level2Prefix": "Ebene 2 · Projekt",
       "outputProjectPrefix": "Projekt"
     },
-    "timeline": {
-      "timelineTitle": "Projekt Wien 21",
-      "trackSite": "Baustelle",
-      "trackInvoice": "Schlussrechnung",
-      "without": "Heute",
-      "with": "Mit tieout",
-      "missing": "fehlt",
-      "billed": "verrechnet",
-      "found": "gefunden",
-      "summaryWithout": "{n} von {total} Änderungen nicht verrechnet",
-      "summaryWith": "Alle {total} Änderungen belegt und verrechnet",
-      "hint": "Umschalten und vergleichen",
+    "invoiceGap": {
+      "project": "Beispielprojekt Wien 21",
+      "evidence": "Dokumentierte Leistung",
+      "invoice": "Schlussrechnung",
+      "summary": "{n} von {total} Änderungen fehlen in der Rechnung",
+      "missing": "Fehlt",
+      "billed": "Verrechnet",
       "events": [
         {
-          "week": "KW 12",
           "type": "WhatsApp",
-          "text": "Bauherr: Steckdose in Raum 5 versetzen",
+          "text": "Steckdose in Raum 5 versetzt",
           "amount": 780,
           "billed": false
         },
         {
-          "week": "KW 15",
           "type": "Stunden",
-          "text": "Kabeltrasse verlängert, 18 Stunden, Stundenzettel unterschrieben",
+          "text": "Kabeltrasse verlängert (18 Stunden)",
           "amount": 1170,
           "billed": true
         },
         {
-          "week": "KW 19",
           "type": "E-Mail",
-          "text": "Bauleitung: 6 Auslässe im 2. OG zusätzlich",
+          "text": "Sechs zusätzliche Auslässe im 2. OG",
           "amount": 2736,
           "billed": false
         },
         {
-          "week": "KW 23",
           "type": "Stunden",
-          "text": "Technikraum umgebaut, 6 Stunden, Stundenzettel ohne Unterschrift",
+          "text": "Technikraum umgebaut (6 Stunden)",
           "amount": 390,
           "billed": false
         },
         {
-          "week": "KW 27",
           "type": "Plan",
-          "text": "Plan Index D: Leitungsweg geändert",
+          "text": "Leitungsweg nach Planindex D geändert",
           "amount": 4120,
           "billed": true
         },
         {
-          "week": "KW 31",
           "type": "Foto",
           "text": "Zusatzleuchten im Stiegenhaus montiert",
           "amount": 1640,
@@ -445,16 +417,96 @@
         }
       ]
     },
-    "zoomHint": "Antippen zum Vergrößern"
+    "zoomHint": "Antippen zum Vergrößern",
+    "solutionTitle": "Ein Haus. Sein digitaler Zwilling.",
+    "house": {
+      "site": "Das gebaute Haus",
+      "siteNote": "Jede Änderung hinterlässt Spuren: auf Plänen, in Mails, Fotos oder Stundenzetteln.",
+      "twin": "Der digitale Zwilling",
+      "missing": "Fehlt in der Schlussrechnung",
+      "unavailable": "Das 3D-Modell konnte in diesem Browser nicht geladen werden."
+    },
+    "lostWork": {
+      "sources": "Projekt-Inbox",
+      "project": "Beispielprojekt Wien 21",
+      "incoming": "Eingänge",
+      "waiting": "Warte auf Meldungen …",
+      "tracked": "Für die Schlussrechnung erfasst",
+      "removed": "Bei der Abrechnung verloren",
+      "missed": "Das würde Ihnen entgehen",
+      "items": [
+        {
+          "source": "E-Mail",
+          "text": "Sechs zusätzliche Auslässe",
+          "amount": 2736,
+          "channel": "email",
+          "drop": null
+        },
+        {
+          "source": "Vor Ort",
+          "text": "Steckdose in Raum 5 versetzt",
+          "amount": 780,
+          "channel": "site",
+          "drop": null
+        },
+        {
+          "source": "Plan",
+          "text": "Leitungsweg nach Index D geändert",
+          "amount": 4120,
+          "channel": "plan",
+          "drop": 0
+        },
+        {
+          "source": "Stundenzettel",
+          "text": "Umbau im Technikraum",
+          "amount": 390,
+          "channel": "hours",
+          "drop": null
+        },
+        {
+          "source": "Aufmaß",
+          "text": "Kabeltrasse verlängert",
+          "amount": 1170,
+          "channel": "app",
+          "drop": 1
+        },
+        {
+          "source": "Agent",
+          "text": "Zusatzleuchten im Stiegenhaus",
+          "amount": 1640,
+          "channel": "chat",
+          "drop": null
+        },
+        {
+          "source": "E-Mail",
+          "text": "Zweiter Datenanschluss",
+          "amount": 460,
+          "channel": "email",
+          "drop": 3
+        },
+        {
+          "source": "Stundenzettel",
+          "text": "Montage der Verteiler",
+          "amount": 840,
+          "channel": "hours",
+          "drop": null
+        },
+        {
+          "source": "Aufmaß",
+          "text": "Zusätzlicher Kabelkanal",
+          "amount": 320,
+          "channel": "app",
+          "drop": 5
+        }
+      ]
+    }
   },
   "video": {
-    "eyebrow": "04 · Produktvideo",
     "title": "tieout in unter einer Minute",
     "label": "Launchfilm von tieout",
     "play": "Video abspielen"
   },
   "team": {
-    "eyebrow": "05 · Über uns",
     "title": "Wer tieout baut",
     "role": "Co-Founder",
     "linkedin": "LinkedIn",
@@ -517,162 +569,98 @@
     ]
   },
   "contact": {
-    "eyebrow": "06 · Demo",
-    "title": "Demo buchen",
-    "sub": "Wir zeigen Ihnen tieout an einem Beispielprojekt. Sie entscheiden danach, ob es zu Ihrem Betrieb passt.",
-    "points": [
-      "30 Minuten, online",
-      "Live an einem Beispielprojekt",
-      "Keine Daten von Ihnen nötig"
-    ],
-    "mailLabel": "Oder per Mail",
-    "mail": "kontakt@tieout.at",
-    "progress": "Schritt {n} von {total}",
-    "back": "Zurück",
-    "next": "Weiter",
-    "steps": {
-      "need": {
-        "label": "Anliegen",
-        "title": "Worum geht es Ihnen?",
-        "options": [
-          "Schlussrechnungen vollständig stellen",
-          "Regieleistungen lückenlos belegen",
-          "Aufmaß und Abrechnung zusammenführen",
-          "Erst einmal ansehen"
-        ]
-      },
-      "trade": {
-        "label": "Gewerk",
-        "title": "In welchem Gewerk arbeiten Sie?",
-        "options": [
-          "Elektro",
-          "Heizung, Lüftung, Sanitär",
-          "Bau",
-          "Anderes Gewerk"
-        ]
-      },
-      "size": {
-        "label": "Betrieb",
-        "title": "Wie groß ist Ihr Betrieb?",
-        "options": [
-          "1 bis 10 Mitarbeitende",
-          "11 bis 50 Mitarbeitende",
-          "51 bis 250 Mitarbeitende",
-          "Über 250 Mitarbeitende"
-        ]
-      },
-      "details": {
-        "label": "Kontakt",
-        "title": "Wohin dürfen wir Ihnen schreiben?"
-      }
-    },
-    "calendlyUrl": "https://calendly.com/northwoodjack181/tieout-meeting",
-    "loading": "Kalender wird geladen …",
-    "book": {
-      "title": "Termin direkt buchen",
-      "sub": "Wählen Sie Tag und Uhrzeit. Die Bestätigung kommt per Mail."
-    },
-    "ask": {
-      "title": "Oder wir melden uns bei Ihnen"
-    },
+    "title": "Kontakt",
+    "sub": "Sie möchten tieout kennenlernen oder haben eine Frage? Schreiben Sie uns.",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
     "email": "E-Mail",
-    "submit": "Absenden",
-    "consent": "Ich bin einverstanden, dass tieout mich zu dieser Anfrage per Mail kontaktiert. Die Einwilligung kann ich jederzeit widerrufen. Details in der Datenschutzerklärung.",
-    "errorEmail": "Bitte eine gültige Mailadresse angeben.",
-    "errorConsent": "Ohne Einwilligung können wir nicht antworten.",
-    "success": "Anfrage erhalten",
-    "successNote": "Vorschau: Das Formular versendet noch nichts. [[PLATZHALTER: Formular-Backend]]"
+    "phone": "Telefonnummer",
+    "company": "Firma",
+    "message": "Nachricht",
+    "optional": "optional",
+    "consent": "Ich bin einverstanden, dass tieout mich zu dieser Anfrage per E-Mail oder unter der angegebenen Telefonnummer kontaktiert.",
+    "privacy": "Datenschutzerklärung",
+    "submit": "Anfrage vorbereiten",
+    "subject": "Kontaktanfrage über tieout.at",
+    "delivery": "Wir öffnen einen E-Mail-Entwurf. Sie senden ihn in Ihrer E-Mail-App ab.",
+    "ready": "Ihre Anfrage ist als E-Mail-Entwurf vorbereitet.",
+    "reopen": "Entwurf öffnen"
   },
   "footer": {
     "claim": "Schlussrechnungen, die nichts liegen lassen.",
-    "legal": "[[PLATZHALTER: Rechtsform]] · [[PLATZHALTER: Adresse]]",
     "impressum": "Impressum",
     "datenschutz": "Datenschutz",
     "linkedin": "LinkedIn",
-    "preview": "Vorschau",
-    "linkedinUrl": "https://www.linkedin.com/company/tieout-at/"
+    "linkedinUrl": "https://www.linkedin.com/company/tieout-at/",
+    "mail": "kontakt@tieout.at"
   },
   "legal": {
     "back": "Zurück zur Startseite",
     "impressum": {
       "title": "Impressum",
-      "note": "Platzhalter. Die Angaben folgen nach der Gründung.",
       "rows": [
-        [
-          "Medieninhaber und Herausgeber",
-          "[[PLATZHALTER: Firmenwortlaut]]"
-        ],
-        [
-          "Rechtsform",
-          "[[PLATZHALTER: Rechtsform]]"
-        ],
-        [
-          "Sitz und Anschrift",
-          "[[PLATZHALTER: Adresse]]"
-        ],
-        [
-          "Firmenbuchnummer",
-          "[[PLATZHALTER: FN]]"
-        ],
-        [
-          "Firmenbuchgericht",
-          "[[PLATZHALTER: Gericht]]"
-        ],
-        [
-          "UID-Nummer",
-          "[[PLATZHALTER: UID]]"
-        ],
-        [
-          "Unternehmensgegenstand",
-          "[[PLATZHALTER: Gegenstand]]"
-        ],
-        [
-          "Geschäftsführung",
-          "[[PLATZHALTER: Namen]]"
-        ],
         [
           "Kontakt",
           "kontakt@tieout.at"
-        ],
-        [
-          "Aufsichtsbehörde, Kammer",
-          "[[PLATZHALTER: Behörde, WKO-Fachgruppe]]"
-        ],
-        [
-          "Blattlinie",
-          "[[PLATZHALTER: Grundlegende Richtung]]"
         ]
       ]
     },
     "datenschutz": {
       "title": "Datenschutzerklärung",
-      "note": "Platzhalter. Der Text wird mit dem Anwalt erstellt, sobald Hosting, Formular und Analytics feststehen.",
       "sections": [
         [
-          "Verantwortlicher",
-          "[[PLATZHALTER: Verantwortlicher nach Art. 4 Z 7 DSGVO]]"
+          "Kontakt",
+          "kontakt@tieout.at"
         ],
         [
-          "Hosting",
-          "[[PLATZHALTER: Anbieter, Standort, AVV]]"
-        ],
-        [
-          "Demo-Anfrage",
-          "[[PLATZHALTER: Zweck, Rechtsgrundlage, Speicherdauer]]"
-        ],
-        [
-          "Analytics",
-          "[[PLATZHALTER: cookielos, Anbieter]]"
-        ],
-        [
-          "Cookies",
-          "Diese Vorschau setzt keine Cookies."
-        ],
-        [
-          "Ihre Rechte",
-          "[[PLATZHALTER: Auskunft, Berichtigung, Löschung, Beschwerde bei der Datenschutzbehörde]]"
+          "Kontaktformular",
+          "Das Formular erstellt aus Ihren Angaben einen E-Mail-Entwurf. Die Website übermittelt die Angaben nicht. Wenn Sie den Entwurf absenden, erhält tieout Ihre E-Mail, um Ihre Anfrage zu beantworten."
         ]
       ]
     }
+  },
+  "workflow": {
+    "title": "Vom Baustellenfoto zur Schlussrechnung",
+    "capture": "1. Per WhatsApp melden",
+    "record": "2. In tieout erfassen",
+    "bill": "3. Verrechnen",
+    "agent": "tieout Agent",
+    "sent": "Gesendet",
+    "item": "Steckdose in Raum 5 versetzt",
+    "project": "Projekt",
+    "projectName": "Wien 21",
+    "price": "Vereinbarter Preis",
+    "evidence": "Beleg",
+    "photo": "Baustellenfoto",
+    "recorded": "Erfasst",
+    "invoice": "Schlussrechnung",
+    "additional": "Zusätzlich verrechnet",
+    "composer": "Nachricht schreiben",
+    "position": "Position",
+    "chatProject": "Grundstück Wien 21, Raum 5.",
+    "chatChange": "Steckdose an die gegenüberliegende Wand versetzt.",
+    "chatPrice": "Mit dem Bauherrn sind {price} vereinbart.",
+    "existing": [
+      {
+        "text": "Kabeltrasse verlängert",
+        "amount": 1170
+      },
+      {
+        "text": "Leitungsweg nach Planindex D geändert",
+        "amount": 4120
+      },
+      {
+        "text": "Zweiter Datenanschluss",
+        "amount": 460
+      }
+    ]
+  },
+  "appPreview": {
+    "search": "Suche",
+    "projects": "Projekte",
+    "inbox": "Eingang",
+    "reports": "Agent",
+    "evidence": "Belege",
+    "invoices": "Schlussrechnungen"
   }
 }
